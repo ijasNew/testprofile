@@ -2,371 +2,143 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Match With Ijas - Profile</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>MatchWithIjas - View Profile</title>
 <link rel="stylesheet" href="style.css">
-
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-
 <div class="container">
 
 <header class="topbar">
-
-<a href="#" class="back">
-<i class="fa-solid fa-arrow-left"></i>
-Back
-</a>
-
-<div class="top-actions">
-
-<button><i class="fa-regular fa-heart"></i> Shortlist</button>
-
-<button><i class="fa-solid fa-share-nodes"></i> Share</button>
-
+<a class="back"><i class="fa fa-arrow-left"></i> Back</a>
+<div class="actions-top">
+<button>❤ Shortlist</button>
+<button><i class="fa fa-share"></i> Share</button>
 </div>
-
 </header>
 
-<!-- PROFILE HEADER -->
-
-<section class="profile-card">
-
+<section class="hero">
 <div class="cover"></div>
+<div class="hero-content">
+<img class="avatar" src="https://picsum.photos/220/260" alt="">
+<div class="info">
+<div class="chips">
+<span class="verified">✔ Verified</span>
+<span>MWI-1052</span>
+<span class="premium">Premium</span>
+<span class="online">● Active Today</span>
+</div>
+<h1>Amina Fathima</h1>
+<p>28 Years • Female • Muslim • Malappuram</p>
 
-<div class="profile-photo">
-
-<img src="https://via.placeholder.com/170x200">
-
+<div class="match-box">
+<div class="circle">92%</div>
+<div>
+<h3>Excellent Match</h3>
+<small>Your profile matches most of her preferences.</small>
+</div>
 </div>
 
-<div class="profile-content">
-
-<div class="badges">
-
-<span class="verified">
-<i class="fa-solid fa-circle-check"></i>
-Verified
-</span>
-
-<span>ID : M52</span>
-
-<span class="premium">
-Premium
-</span>
-
+<div class="state waiting">
+<button class="primary">✔ Interest Sent</button>
+<span>Waiting for response</span>
 </div>
 
-<h1>MANISHA</h1>
-
-<p class="subtitle">
-22 Years • Female • Hindu • Malappuram
-</p>
-
-<div class="buttons">
-
-<button class="interest">
-<i class="fa-solid fa-heart"></i>
-Send Interest
-</button>
-
-<button class="secondary">
-<i class="fa-brands fa-whatsapp"></i>
-WhatsApp
-</button>
-
-<button class="secondary">
-<i class="fa-solid fa-phone"></i>
-Call
-</button>
+<!-- Alternate states:
+<div class="state receive"><button class="accept">Accept</button><button class="decline">Decline</button></div>
+<div class="state accepted"><button class="call">Call</button><button class="wa">WhatsApp</button></div>
+-->
 
 </div>
-
 </div>
-
 </section>
 
-<!-- QUICK INFO -->
-
-<section class="card">
-
+<div class="grid2">
+<div class="card">
 <h2>Quick Information</h2>
-
-<div class="grid">
-
-<div><span>Age</span><strong>22 Years</strong></div>
-
-<div><span>Height</span><strong>157 cm</strong></div>
-
-<div><span>Body Type</span><strong>Average</strong></div>
-
-<div><span>Complexion</span><strong>Fair</strong></div>
-
-<div><span>Marital Status</span><strong>Never Married</strong></div>
-
-<div><span>Physical Status</span><strong>Normal</strong></div>
-
-<div><span>Religion</span><strong>Hindu</strong></div>
-
-<div><span>Community</span><strong>Nair</strong></div>
-
-<div><span>Education</span><strong>Diploma</strong></div>
-
-<div><span>Profession</span><strong>Accountant</strong></div>
-
-<div><span>Income</span><strong>₹4,80,000</strong></div>
-
-<div><span>Location</span><strong>Malappuram</strong></div>
-
+<div class="list">
+<div><b>Age</b><span>28 Years</span></div>
+<div><b>Height</b><span>165 cm</span></div>
+<div><b>Education</b><span>B.Tech</span></div>
+<div><b>Profession</b><span>Software Engineer</span></div>
+<div><b>Income</b><span>$18,000</span></div>
+<div><b>Location</b><span>Malappuram</span></div>
+</div>
 </div>
 
-</section>
-
-<!-- ABOUT -->
-
-<section class="card">
-
-<h2>About Me</h2>
-
-<p>
-
-Simple family-oriented girl looking for a caring,
-
-responsible and understanding partner.
-
-</p>
-
-</section>
-
-<!-- PERSONAL -->
-
-<section class="card">
-
-<h2>Personal Information</h2>
-
-<div class="grid">
-
-<div><span>Full Name</span><strong>Manisha</strong></div>
-
-<div><span>DOB</span><strong>18/07/2004</strong></div>
-
-<div><span>Gender</span><strong>Female</strong></div>
-
-<div><span>Body Type</span><strong>Average</strong></div>
-
-<div><span>Complexion</span><strong>Fair</strong></div>
-
-<div><span>Physical Status</span><strong>Normal</strong></div>
-
-<div><span>Marital Status</span><strong>Never Married</strong></div>
-
-<div><span>Kids</span><strong>No</strong></div>
-
-<div><span>Profile Created By</span><strong>Father</strong></div>
-
+<div class="card">
+<h2>Why You Match</h2>
+<ul class="checks">
+<li class="ok">✔ Age matches</li>
+<li class="ok">✔ Height matches</li>
+<li class="ok">✔ Religion matches</li>
+<li class="ok">✔ Education matches</li>
+<li class="bad">✖ Preferred location doesn't match</li>
+</ul>
+</div>
 </div>
 
-</section>
+<div class="card">
+<h2>About</h2>
+<p>Simple, family-oriented person looking for a caring and responsible life partner.</p>
+</div>
 
-<!-- CONTACT -->
-
-<section class="card">
-
+<div class="card locked-card">
 <h2>Contact Information</h2>
-
-<div class="grid">
-
-<div>
-
-<span>Phone</span>
-
-<strong>Hidden until Interest Accepted</strong>
-
+<div class="locked">
+<p>Phone : 9876543210</p>
+<p>WhatsApp : 9876543210</p>
+<p>Address : House Name, Place, District</p>
+</div>
+<div class="overlay">
+<i class="fa fa-lock"></i>
+<h3>Contact Locked</h3>
+<p>You can view contact details after your interest is accepted.</p>
+</div>
 </div>
 
-<div>
-
-<span>WhatsApp</span>
-
-<strong>Hidden</strong>
-
-</div>
-
-<div>
-
-<span>Native Place</span>
-
-<strong>Malappuram</strong>
-
-</div>
-
-<div>
-
-<span>Address</span>
-
-<strong>Hidden</strong>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- RELIGION -->
-
-<section class="card">
-
-<h2>Religious Information</h2>
-
-<div class="grid">
-
-<div><span>Religion</span><strong>Hindu</strong></div>
-
-<div><span>Community</span><strong>Nair</strong></div>
-
-<div><span>Star</span><strong>Atham</strong></div>
-
-<div><span>Raasi</span><strong>Medam</strong></div>
-
-<div><span>Dosham</span><strong>No</strong></div>
-
-</div>
-
-</section>
-
-<!-- EDUCATION -->
-
-<section class="card">
-
-<h2>Education & Career</h2>
-
-<div class="grid">
-
-<div><span>Education</span><strong>Diploma</strong></div>
-
-<div><span>College</span><strong>XYZ College</strong></div>
-
-<div><span>Profession</span><strong>Accountant</strong></div>
-
-<div><span>Company</span><strong>ABC Pvt Ltd</strong></div>
-
-<div><span>Income</span><strong>₹4,80,000</strong></div>
-
-<div><span>Location</span><strong>Malappuram</strong></div>
-
-</div>
-
-</section>
-
-<!-- FAMILY -->
-
-<section class="card">
-
-<h2>Family Details</h2>
-
-<div class="grid">
-
-<div><span>Father</span><strong>Business</strong></div>
-
-<div><span>Mother</span><strong>Housewife</strong></div>
-
-<div><span>Brothers</span><strong>1</strong></div>
-
-<div><span>Sisters</span><strong>1</strong></div>
-
-<div><span>Family Type</span><strong>Nuclear</strong></div>
-
-<div><span>Family Status</span><strong>Middle Class</strong></div>
-
-<div><span>Family Values</span><strong>Traditional</strong></div>
-
-<div><span>Home Type</span><strong>Own House</strong></div>
-
-</div>
-
-</section>
-
-<!-- PARTNER -->
-
-<section class="card">
-
+<div class="card">
 <h2>Partner Preference</h2>
-
-<div class="grid">
-
-<div><span>Age</span><strong>24 - 29</strong></div>
-
-<div><span>Height</span><strong>160-175 cm</strong></div>
-
-<div><span>Religion</span><strong>Hindu</strong></div>
-
-<div><span>Education</span><strong>Degree</strong></div>
-
-<div><span>Income</span><strong>₹5 Lakh+</strong></div>
-
-<div><span>Location</span><strong>Kerala</strong></div>
-
-<div><span>Family Values</span><strong>Moderate</strong></div>
-
+<table>
+<tr><td>Age</td><td>26 - 34</td><td class="ok">✔ Matches</td></tr>
+<tr><td>Height</td><td>165 - 180 cm</td><td class="ok">✔ Matches</td></tr>
+<tr><td>Religion</td><td>Muslim</td><td class="ok">✔ Matches</td></tr>
+<tr><td>Education</td><td>Degree+</td><td class="ok">✔ Matches</td></tr>
+<tr><td>Income</td><td>$15,000+</td><td class="ok">✔ Matches</td></tr>
+<tr><td>Location</td><td>Malappuram</td><td class="bad">✖ Not Match</td></tr>
+</table>
 </div>
 
-<p class="expectation">
-
-Looking for a caring, educated and family-oriented person.
-
-</p>
-
-</section>
-
-<!-- GALLERY -->
-
-<section class="card">
-
+<div class="card">
 <h2>Gallery</h2>
-
 <div class="gallery">
-
-<img src="https://picsum.photos/300?1">
-
-<img src="https://picsum.photos/300?2">
-
-<img src="https://picsum.photos/300?3">
-
-<img src="https://picsum.photos/300?4">
-
+<img src="https://picsum.photos/250?1">
+<img src="https://picsum.photos/250?2">
+<img src="https://picsum.photos/250?3">
+<img src="https://picsum.photos/250?4">
+</div>
 </div>
 
-</section>
+<div class="card">
+<h2>Verification</h2>
+<div class="badges">
+<span>✔ Phone</span>
+<span>✔ Home</span>
+<span>✔ ID</span>
+<span>✔ Profile</span>
+</div>
+</div>
 
-<!-- VERIFICATION -->
-
-
-
-<!-- SIMILAR -->
-
-<section class="card">
-
+<div class="card">
 <h2>Similar Profiles</h2>
-
 <div class="similar">
-
-<div class="mini-card">Profile 1</div>
-
-<div class="mini-card">Profile 2</div>
-
-<div class="mini-card">Profile 3</div>
-
+<div class="mini">Profile</div>
+<div class="mini">Profile</div>
+<div class="mini">Profile</div>
+</div>
 </div>
 
-</section>
-
 </div>
-
 </body>
 </html>
